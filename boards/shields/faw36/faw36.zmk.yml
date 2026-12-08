@@ -4,7 +4,7 @@ name: FAW36
 type: shield
 url: https://github.com/germain-gadel
 requires:
-  - xiao_ble
+  - xiao_ble//zmk
 features:
   - keys
   - encoder
