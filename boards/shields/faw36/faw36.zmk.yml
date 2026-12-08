@@ -3,7 +3,7 @@ id: faw36
 name: FAW36
 type: shield
 url: https://github.com/germain-gadel
-requires: [seeed_xiao]
+requires: [seeeduino_xiao]
 features:
   - keys
   - encoder
