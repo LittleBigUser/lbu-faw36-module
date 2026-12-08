@@ -14,9 +14,9 @@
 #board: [ "seeed_xiao" ]
 #shield: [ "faw36_left", "faw36_right" ]
 include:
-  - board: seeed_xiao
+  - board: seeeduino_xiao
     shield: faw36_left
-  - board: seeed_xiao
+  - board: seeeduino_xiao
     shield: faw36_right
-  - board: seeed_xiao
+  - board: seeeduino_xiao
     shield: settings_reset
