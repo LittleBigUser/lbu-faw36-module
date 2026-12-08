@@ -11,12 +11,12 @@
 #   - board: nice_nano_v2
 #     shield: reviung41
 #
-#board: [ "xiao_ble" ]
+#board: [ "seeed_xiao" ]
 #shield: [ "faw36_left", "faw36_right" ]
 include:
-  - board: seeeduino_xiao
+  - board: seeed_xiao
     shield: faw36_left
-  - board: seeeduino_xiao
+  - board: seeed_xiao
     shield: faw36_right
-  - board: seeeduino_xiao
+  - board: seeed_xiao
     shield: settings_reset

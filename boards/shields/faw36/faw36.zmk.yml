@@ -2,8 +2,8 @@ file_format: "1"
 id: faw36
 name: FAW36
 type: shield
-url: https://github.com/germain-gadel
-requires: [seeeduino_xiao]
+url: https://github.com/LittleBigUser
+requires: [seeed_xiao]
 features:
   - keys
   - encoder
