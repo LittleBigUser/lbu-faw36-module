@@ -1,3 +1,4 @@
+name: zmk_keyboard_faw36
 build:
   settings:
     board_root: .
